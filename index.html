@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Resume Service — Landing</title>
+
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="header">
+    <div class="nav-container container">
+      <!-- LOGO (left) -->
+      <div class="nav-left">
+        <img class="logo-img" src="assets/images/logo.svg" alt="Company logo">
+      </div>
+
+      <!-- LINKS (center) -->
+      <nav class="nav-center" aria-label="Primary Navigation">
+        <a href="#" class="nav-link">Home</a>
+        <a href="#" class="nav-link">About Us</a>
+        <a href="#" class="nav-link">Our Services</a>
+        <a href="#" class="nav-link">Pricing</a>
+        <a href="#" class="nav-link">FAQ</a>
+      </nav>
+
+      <!-- CTA + hamburger (right) -->
+      <div class="nav-right">
+        <a class="btn-quote" href="#">Get A Quote</a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- MOBILE SLIDE PANEL -->
+    <div class="mobile-overlay" id="mobileOverlay" aria-hidden="true">
+      <div class="mobile-panel" role="dialog" aria-modal="true" aria-label="Mobile menu">
+        
+        <!-- Header section inside mobile menu -->
+        <div class="mobile-header">
+          <img src="assets/images/logo.svg" alt="Company Logo" class="mobile-logo" />
+          <button class="mobile-close" id="mobileClose" aria-label="Close menu">✕</button>
+        </div>
+
+        <!-- Navigation links -->
+        <nav class="mobile-links" aria-label="Mobile Navigation">
+          <a href="#">Home</a>
+          <a href="#">About Us</a>
+          <a href="#">Our Services</a>
+          <a href="#">Pricing</a>
+          <a href="#">FAQ</a>
+          <a class="mobile-cta-inline" href="#">Contact Us</a>
+        </nav>
+        <!-- Bottom button -->
+        <a class="mobile-cta" href="#">Contact Us</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section class="hero">
+      <div class="hero-inner container">
+        <!-- LEFT: text -->
+        <div class="hero-left">
+          <h1 class="hero-title">
+            Your Resume
+            <span class="accent">Deserves A Yes</span>
+            <span class="hero-break">Let’s Make It Happen</span>
+          </h1>
+
+          <p class="hero-sub">
+            If Your Resume Isn’t Getting Responses, It’s Time For An Upgrade.
+            Get An ATS-Optimized Resume Crafted By HR Experts To Help You Land More Interviews.
+          </p>
+
+          <div class="hero-ctas">
+            <a class="btn-primary" href="#">RESUME PAKAGES</a>
+            <a class="btn-outline" href="#">CONTACT US</a>
+          </div>
+        </div>
+
+        <!-- RIGHT: image + shapes + stat card -->
+        <div class="hero-right">
+          <!-- large pink rounded area is produced with ::before in CSS -->
+          <div class="pink-circle-small" aria-hidden="true"></div>
+
+          <img class="hero-image" src="assets/images/hero-girl.png" alt="Hero" />
+
+          <!-- Rating card -->
+          <div class="stat-card rating-card" role="note" aria-label="Instructor rating">
+            <div class="rating-row">
+              <div class="rating-top">
+                <span class="rating-value">4.9</span>
+                <span class="star">⭐⭐⭐⭐⭐</span>
+              </div>
+              <div class="stat-title">Instructor Rating</div>
+            </div>
+          </div>
+
+          <!-- Resumes card -->
+          <div class="stat-card resumes-card" role="note" aria-label="Resumes created">
+            <div class="resume-row">
+              <img src="assets/images/mask-cap.png" alt="Cap Icon" class="resume-icon" />
+              <div class="resume-text">
+                <span class="resume-number">260+</span>
+                <span class="resume-label">Online Resumes Created</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-divider" aria-hidden="true"></div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features">
+      <div class="container">
+        <div class="what-you-get">What You Get</div>
+        <h2 class="features-head">
+          You’re Not Just <span class="accent">Another Applicant</span> And Your Resume Shouldn’t Look Like One
+        </h2>
+
+        <div class="features-grid">
+          <article class="feature">
+            <img src="assets/images/icon-resume.png" alt="Resume" class="feature-icon">
+            <h3 class="feature-title">A Resume Format That Gets You Interviews</h3>
+            <p class="feature-desc">Get a professionally written, keyword-optimized resume that lands in recruiter inboxes.</p>
+          </article>
+
+          <article class="feature">
+            <img src="assets/images/icon-cover.png" alt="Cover Letter" class="feature-icon">
+            <h3 class="feature-title">A Cover Letter Style That Stands Out Strong</h3>
+            <p class="feature-desc">Stand out with a cover letter that speaks directly to the role and reflects your strengths.</p>
+          </article>
+
+          <article class="feature">
+            <img src="assets/images/icon-profile.png" alt="LinkedIn" class="feature-icon">
+            <h3 class="feature-title">A LinkedIn Profile That Works For You</h3>
+            <p class="feature-desc">Attract the right eyes, start conversations, and show up in recruiter searches.</p>
+          </article>
+
+          <article class="feature">
+            <img src="assets/images/icon-interview.png" alt="Interview" class="feature-icon">
+            <h3 class="feature-title">An Interview Strategy That Builds Confidence</h3>
+            <p class="feature-desc">Interview preparation with real HR professionals so you speak clearly & confidently.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">© <span id="year"></span> Company. All rights reserved.</div>
+  </footer>
+
+  <!-- JS (mobile toggle + year) -->
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const mobileOverlay = document.getElementById('mobileOverlay');
+    const mobileClose = document.getElementById('mobileClose');
+
+    function openMobile() {
+      mobileOverlay.classList.add('open');
+      mobileOverlay.setAttribute('aria-hidden','false');
+      hamburger.setAttribute('aria-expanded','true');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeMobile() {
+      mobileOverlay.classList.remove('open');
+      mobileOverlay.setAttribute('aria-hidden','true');
+      hamburger.setAttribute('aria-expanded','false');
+      document.body.style.overflow = '';
+    }
+    hamburger.addEventListener('click', openMobile);
+    mobileClose.addEventListener('click', closeMobile);
+    mobileOverlay.addEventListener('click', (e) => { if (e.target === mobileOverlay) closeMobile(); });
+
+    // dynamic year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
